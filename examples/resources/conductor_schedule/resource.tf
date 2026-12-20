@@ -7,8 +7,7 @@ resource "conductor_schedule" "this" {
     "zoneId": "UTC",
     "startWorkflowRequest": {
       "name": "daily_report_workflow",
-      "input": {},
-      "correlationId": "daily-report-${scheduledTime}"
+      "input": {}
     },
     "paused": false,
     "runCatchupScheduleInstances": false
